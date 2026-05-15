@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MuseoEgiptoApp</string>
+    <string name="museo">🏺 Museo del Antiguo Egipto</string>
+    <string name="vida_cotidiana">Vida cotidiana</string>
+    <string name="arquitectura">Arquitectura</string>
+    <string name="arte">Arte</string>
+    <string name="titulo_vida_cotidiana">Vida cotidiana en el Antiguo Egipto</string>
+    <string name="titulo_arquitectura_egipcia">Arquitectura Egipcia</string>
+    <string name="titulo_arte">Arte del Antiguo Egipto</string>
+    <string name="explicacion_home">Bienvenido al Museo Interactivo del Antiguo Egipto.\nExplora las distintas salas usando los botones o deslizando hacia la izquierda para avanzar.\nSi deseas volver al inicio desde cualquier sala, simplemente desliza hacia la derecha.</string>
+    <string name="figuras_descripcion">Imagen con diferentes figuras egipcias antiguas</string>
+    <string name="vida_en_egipto">Imagen que muestra diferentes personas en tipo procesion dentro de un palacio.</string>
+    <string name="descripción_dibujo_vida">Dibujo que muestra la vida en las calles de Egipto, transportante esculturas y algunas edificaciones de fondo\n</string>
+    <string name="descripcion_columnas">Imagenq que muestra algunas columnas egipcias</string>
+    <string name="texto_arquitectura">La arquitectura egipcia se caracteriza por sus enormes construcciones como pirámides y templos, diseñados con precisión matemática y un profundo simbolismo religioso.</string>
+    <string name="descripcion_arte">Imagen que muestra columnas con jeroglificos</string>
+    <string name="explicacion_arte">El arte del Antiguo Egipto se expresa a través de jeroglíficos, esculturas y pinturas que representaban dioses, faraones y escenas de la vida cotidiana con un estilo simbólico y detallado.</string>
+</resources>
